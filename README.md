@@ -27,7 +27,8 @@ Desenvolvi um agente de IA utilizando n8n e Supabase, capaz de gerenciar produto
 
 Aplicar meus conhecimentos em automação e Inteligência Artificial para simplificar a gestão de estoque, reduzir tarefas manuais e garantir a integridade dos dados.
 
-#### LINkS
+#### LINKS
 
 [teste agente](https://souimktalan.app.n8n.cloud/webhook/78fe88ce-adbf-4199-bbd6-595051c61aea/chat)
-[Arquivo do Agente]()
+
+[Arquivo JSON do Agente](https://github.com/AlanAlves89/SoulCodeBootCampMKT/blob/main/Agente-Gestor-de-Estoque.json)
