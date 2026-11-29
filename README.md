@@ -23,9 +23,6 @@ Desenvolvi um agente de IA utilizando n8n e Supabase, capaz de gerenciar produto
 - Inteligência Artificial
 - Prompt Engineering
 
-#### Objetivo
-
-Aplicar meus conhecimentos em automação e Inteligência Artificial para simplificar a gestão de estoque, reduzir tarefas manuais e garantir a integridade dos dados.
 
 #### LINKS
 
